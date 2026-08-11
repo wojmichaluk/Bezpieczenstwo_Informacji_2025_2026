@@ -1,0 +1,277 @@
+===== RAPORT LABORATORIUM RAID I SZYFROWANIE =====
+Data: Thu May 14 08:12:00 UTC 2026
+Student: ubuntuvm@UbuntuVM
+
+=== PUNKT KONTROLNY 1: RAID 0 ===
+Personalities : [raid0] 
+md0 : active raid0 sdc[1] sdb[0]
+      2093056 blocks super 1.2 512k chunks
+      
+unused devices: <none>
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:14:47 2026
+        Raid Level : raid0
+        Array Size : 2093056 (2044.00 MiB 2143.29 MB)
+      Raid Devices : 2
+     Total Devices : 2
+       Persistence : Superblock is persistent
+
+       Update Time : Thu May 14 08:14:47 2026
+             State : clean 
+    Active Devices : 2
+   Working Devices : 2
+    Failed Devices : 0
+     Spare Devices : 0
+
+            Layout : original
+        Chunk Size : 512K
+
+Consistency Policy : none
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 34ae11b8:de0a8bd1:3114ecad:4eecd671
+            Events : 0
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       1       8       32        1      active sync   /dev/sdc
+NAME   MAJ:MIN RM   SIZE RO TYPE  MOUNTPOINTS
+loop0    7:0    0     4K  1 loop  /snap/bare/5
+loop1    7:1    0  61.9M  1 loop  /snap/core24/1588
+loop2    7:2    0  68.9M  1 loop  /snap/core22/2134
+loop3    7:3    0  19.9M  1 loop  /snap/desktop-security-center/152
+loop4    7:4    0 231.9M  1 loop  /snap/firefox/6961
+loop5    7:5    0  11.4M  1 loop  /snap/desktop-security-center/60
+loop6    7:6    0 493.6M  1 loop  /snap/gnome-42-2204/228
+loop7    7:7    0 552.9M  1 loop  /snap/gnome-46-2404/154
+loop8    7:8    0  91.7M  1 loop  /snap/gtk-common-themes/1535
+loop9    7:9    0 174.6M  1 loop  /snap/mesa-2404/1166
+loop10   7:10   0  13.1M  1 loop  /snap/prompting-client/105
+loop11   7:11   0  17.5M  1 loop  /snap/prompting-client/221
+loop12   7:12   0    17M  1 loop  /snap/snap-store/1301
+loop13   7:13   0  14.9M  1 loop  /snap/snap-store/1368
+loop14   7:14   0  44.2M  1 loop  /snap/snapd/25205
+loop15   7:15   0   552K  1 loop  /snap/snapd-desktop-integration/316
+sda      8:0    0    25G  0 disk  
+├─sda1   8:1    0     1G  0 part  /boot/efi
+└─sda2   8:2    0  23.9G  0 part  /
+sdb      8:16   0     1G  0 disk  
+└─md0    9:0    0     2G  0 raid0 /mnt/raid0
+sdc      8:32   0     1G  0 disk  
+└─md0    9:0    0     2G  0 raid0 /mnt/raid0
+sdd      8:48   0     1G  0 disk  
+sde      8:64   0     1G  0 disk  
+sdf      8:80   0     1G  0 disk  
+sr0     11:0    1  1024M  0 rom   
+512+0 records in
+512+0 records out
+536870912 bytes (537 MB, 512 MiB) copied, 0.142852 s, 3.8 GB/s
+=== PUNKT KONTROLNY 2: RAID 1 ===
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:27:18 2026
+        Raid Level : raid1
+        Array Size : 1046528 (1022.00 MiB 1071.64 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 2
+     Total Devices : 2
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Thu May 14 08:29:14 2026
+             State : clean 
+    Active Devices : 2
+   Working Devices : 2
+    Failed Devices : 0
+     Spare Devices : 0
+
+Consistency Policy : bitmap
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 696c8ea0:aed683db:50010b29:8e03123c
+            Events : 18
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       1       8       32        1      active sync   /dev/sdc
+=== AWARIA DYSKU RAID 1 ===
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:27:18 2026
+        Raid Level : raid1
+        Array Size : 1046528 (1022.00 MiB 1071.64 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 2
+     Total Devices : 2
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Thu May 14 08:34:42 2026
+             State : clean, degraded 
+    Active Devices : 1
+   Working Devices : 1
+    Failed Devices : 1
+     Spare Devices : 0
+
+Consistency Policy : bitmap
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 696c8ea0:aed683db:50010b29:8e03123c
+            Events : 30
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       -       0        0        1      removed
+
+       1       8       32        -      faulty   /dev/sdc
+=== ODBUDOWA MACIERZY RAID 1 ===
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:27:18 2026
+        Raid Level : raid1
+        Array Size : 1046528 (1022.00 MiB 1071.64 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 2
+     Total Devices : 2
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Thu May 14 08:36:46 2026
+             State : clean 
+    Active Devices : 2
+   Working Devices : 2
+    Failed Devices : 0
+     Spare Devices : 0
+
+Consistency Policy : bitmap
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 696c8ea0:aed683db:50010b29:8e03123c
+            Events : 53
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       2       8       32        1      active sync   /dev/sdc
+=== PUNKT KONTROLNY 3: RAID 5 ===
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:43:59 2026
+        Raid Level : raid5
+        Array Size : 2093056 (2044.00 MiB 2143.29 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 3
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Thu May 14 08:44:05 2026
+             State : clean 
+    Active Devices : 3
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 1
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 56979cca:ec0ac7f9:ece31b4a:2be6044e
+            Events : 19
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       1       8       32        1      active sync   /dev/sdc
+       4       8       48        2      active sync   /dev/sdd
+
+       3       8       64        -      spare   /dev/sde
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/md0        2.0G  532K  1.9G   1% /mnt/raid5
+=== AWARIA I ODBUDOWA RAID 5 ===
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:43:59 2026
+        Raid Level : raid5
+        Array Size : 2093056 (2044.00 MiB 2143.29 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 3
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Thu May 14 08:54:47 2026
+             State : clean 
+    Active Devices : 3
+   Working Devices : 3
+    Failed Devices : 1
+     Spare Devices : 0
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 56979cca:ec0ac7f9:ece31b4a:2be6044e
+            Events : 39
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       3       8       64        1      active sync   /dev/sde
+       4       8       48        2      active sync   /dev/sdd
+
+       1       8       32        -      faulty   /dev/sdc
+=== WYMIANA DYSKU RAID 5 ===
+/dev/md0:
+           Version : 1.2
+     Creation Time : Thu May 14 08:43:59 2026
+        Raid Level : raid5
+        Array Size : 2093056 (2044.00 MiB 2143.29 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 3
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Thu May 14 08:57:57 2026
+             State : clean 
+    Active Devices : 3
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 1
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : UbuntuVM:0  (local to host UbuntuVM)
+              UUID : 56979cca:ec0ac7f9:ece31b4a:2be6044e
+            Events : 41
+
+    Number   Major   Minor   RaidDevice State
+       0       8       16        0      active sync   /dev/sdb
+       3       8       64        1      active sync   /dev/sde
+       4       8       48        2      active sync   /dev/sdd
+
+       5       8       32        -      spare   /dev/sdc
+=== PUNKT KONTROLNY 4: LVM RAID 1 ===
+  LV                   VG         Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_mirror            vg_storage rwi-aor--- 1.00g                                    100.00          
+  [lv_mirror_rimage_0] vg_storage iwi-aor--- 1.00g                                                    
+  [lv_mirror_rimage_1] vg_storage iwi-aor--- 1.00g                                                    
+  [lv_mirror_rmeta_0]  vg_storage ewi-aor--- 4.00m                                                    
+  [lv_mirror_rmeta_1]  vg_storage ewi-aor--- 4.00m                                                    
+  PV         VG         Fmt  Attr PSize    PFree   
+  /dev/sdb   vg_storage lvm2 a--  1020.00m       0 
+  /dev/sdc   vg_storage lvm2 a--  1020.00m       0 
+  /dev/sdd   vg_storage lvm2 a--  1020.00m 1012.00m
+  /dev/sde   vg_storage lvm2 a--  1020.00m 1012.00m
