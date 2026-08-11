@@ -1,0 +1,14 @@
+- Sieć OT (Operational Technology) to infrastruktura sprzętowa i programowa służąca do monitorowania
+i sterowania procesami fizycznymi, maszynami oraz produkcją
+- DynoWiper został stworzony przy użyciu Visual C++
+- Serwer C2 (Command & Control) to centralny punkt infrastruktury wykorzystywany przez cyberprzestępców
+do zarządzania zainfekowanymi komputerami (botnetami), przesyłania komend i wykradania danych
+- HMI (Human-Machine Interface) to przemysłowy interfejs między maszyną lub procesem a operatorem, który
+go obsługuje
+- GPOGUID (Group Policy Object Globally Unique Identifier) to unikalny, 128-bitowy identyfikator liczbowy
+przypisany do każdego obiektu zasad grupy (GPO) w usłudze Active Directory systemu Windows
+- Serwer VPS (Virtual Private Server) to wirtualna, odizolowana część fizycznego serwera, działająca jak
+dedykowana maszyna z własnym systemem operacyjnym, zasobami (RAM, CPU, SSD) i pełnymi uprawnieniami roota
+- Grupa Sandworm jest powiązana z rosyjskim wywiadem wojskowym
+- IoC (Indicators of Compromise) to techniczne ślady (np. hasze plików, adresy IP, nazwy domen), które
+z dużym prawdopodobieństwem wskazują na naruszenie bezpieczeństwa systemu lub sieci
